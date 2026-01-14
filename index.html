@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon QR Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>QR <span class="accent">Code</span> Generator</h1>
+            <p>Sleek. Fast. Neon.</p>
+        </header>
+
+        <div class="main-card glass">
+            <div class="input-group">
+                <label for="content">URL or Message</label>
+                <input type="text" id="content" placeholder="https://example.com" autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="filename">File Name</label>
+                <input type="text" id="filename" placeholder="my_awesome_qr" autocomplete="off">
+            </div>
+
+            <button id="generateBtn" class="btn-primary">
+                Generate QR
+                <div class="btn-glow"></div>
+            </button>
+
+            <div id="qrResult" class="qr-container hidden">
+                <div class="qr-wrapper">
+                    <img id="qrImage" src="" alt="Generated QR Code">
+                </div>
+                <button id="downloadBtn" class="btn-secondary">Download PNG</button>
+            </div>
+        </div>
+
+        <div id="loader" class="loader hidden">
+            <div class="spinner"></div>
+            <p>Crafting your QR...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
